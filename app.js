@@ -54,7 +54,6 @@ function initSlideshow() {
           </div>
         ` : ""}
       </div>
-      <div class="section-sub">Slide ${i + 1} of ${slidesData.length}</div>
     </article>
   `).join("");
 
