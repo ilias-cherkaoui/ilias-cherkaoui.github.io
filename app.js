@@ -10,22 +10,30 @@ const slidesData = [
   {
     badge: "Flagship Grant • PI",
     title: "AIQ-Shield (€123,373 — TU RISE)",
-    desc: "Quantum-Proofing AI: A Zero-Trust Approach combining post-quantum cryptography and formal assurance."
+    desc: "Quantum-Proofing AI: A Zero-Trust Approach combining post-quantum cryptography and formal assurance.",
+    logo: "assets/img/logos/aiq_shield.jpg",
+    logoAlt: "AIQ-Shield logo"
   },
   {
     badge: "National Infrastructure",
     title: "IrelandQCI (€10M)",
-    desc: "Building a Quantum Communication Infrastructure for Ireland under Digital Europe & Irish Government."
+    desc: "Building a Quantum Communication Infrastructure for Ireland under Digital Europe & Irish Government.",
+    logo: "assets/img/logos/irelandQCI.png",
+    logoAlt: "IrelandQCI logo"
   },
   {
     badge: "Patent Filing • 2026",
-    title: "UK Patent Application GB2613872.7",
-    desc: "Quantum-verified, tamper-evident ML-KEM key exchange embedding CHSH nonlocality verification."
+    title: "UK Patent Application GB2613872.7 — PairLock",
+    desc: "Quantum-verified, tamper-evident ML-KEM key exchange embedding CHSH nonlocality verification.",
+    logo: "assets/img/logos/pairlock.png",
+    logoAlt: "PairLock logo"
   },
   {
     badge: "Horizon Europe",
     title: "QUESTING (€4.5M) & Q-FENCE (€7.5M)",
-    desc: "Quantum network debugging, supervision, and quantum-resistant digital infrastructure."
+    desc: "Quantum network debugging, supervision, and quantum-resistant digital infrastructure.",
+    logo: "assets/img/logos/qfence.png",
+    logoAlt: "Q-FENCE logo"
   }
 ];
 
@@ -40,6 +48,11 @@ function initSlideshow() {
         <div class="slide-badge">${s.badge}</div>
         <h3>${s.title}</h3>
         <p>${s.desc}</p>
+        ${s.logo ? `
+          <div class="slide-logos">
+            <img src="${s.logo}" alt="${s.logoAlt}" class="slide-logo" loading="lazy" />
+          </div>
+        ` : ""}
       </div>
       <div class="section-sub">Slide ${i + 1} of ${slidesData.length}</div>
     </article>
@@ -134,7 +147,7 @@ function renderBlogFilters() {
   if (!wrap) return;
   const cats = ["All", ...new Set(state.posts.blog.map(p => p.category))];
   wrap.innerHTML = cats.map(c => `
-    <button class="chip ${state.blogFilter === c ? "active" : ""}" onclick="setBlogFilter('${c.replace(/'/g, "\'")}')">${c}</button>
+    <button class="chip ${state.blogFilter === c ? "active" : ""}" onclick="setBlogFilter('${c.replace(/'/g, "\\'")}')">${c}</button>
   `).join("");
 }
 
