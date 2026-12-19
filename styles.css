@@ -437,3 +437,22 @@ footer {
   max-width: 180px;
   object-fit: contain;
 }
+
+.slide-logos {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0.9rem;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  border: none;
+}
+
+.slide-logo {
+  display: block;
+  height: 44px;
+  width: auto;
+  max-width: 240px;
+  border-radius: 8px;
+  object-fit: contain;
+}
