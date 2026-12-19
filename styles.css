@@ -257,17 +257,19 @@ footer {
   .nav-links.open { display: flex; }
 }
 
-.social-icons {
-  display: flex;
+#contact .social-icons {
+  display: flex !important;
+  flex-direction: row !important;
   flex-wrap: wrap;
   gap: 0.9rem;
   align-items: center;
   margin-top: 0.5rem;
 }
 
-.icon-btn {
+#contact .icon-btn {
   width: 48px;
   height: 48px;
+  flex: 0 0 48px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -278,13 +280,14 @@ footer {
   transition: transform 0.2s ease, color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
 }
 
-.icon-btn svg {
+#contact .icon-btn svg {
   width: 22px;
   height: 22px;
+  display: block;
 }
 
-.icon-btn:hover,
-.icon-btn:focus-visible {
+#contact .icon-btn:hover,
+#contact .icon-btn:focus-visible {
   color: #38bdf8;
   border-color: #38bdf8;
   background: rgba(56, 189, 248, 0.12);
