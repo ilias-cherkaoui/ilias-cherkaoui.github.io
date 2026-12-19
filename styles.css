@@ -393,3 +393,29 @@ footer {
   background: rgba(56, 189, 248, 0.12);
   border: 1px solid rgba(125, 211, 252, 0.34);
 }
+
+:root {
+  --accent: #38bdf8;
+  --accent-2: #7dd3fc;
+}
+
+.eyebrow {
+  color: #e0f2fe !important;
+  background: rgba(56, 189, 248, 0.16) !important;
+  border: 1px solid rgba(125, 211, 252, 0.45) !important;
+}
+
+.bg-layer {
+  background-color: #091a33 !important;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(6, 16, 34, 0.14) 0%,
+      rgba(6, 16, 34, 0.34) 55%,
+      rgba(6, 16, 34, 0.58) 100%
+    ),
+    radial-gradient(circle at 20% 25%, rgba(56, 189, 248, 0.24), transparent 50%),
+    radial-gradient(circle at 82% 72%, rgba(125, 211, 252, 0.18), transparent 55%),
+    url("assets/img/crypto-bg.jpeg") !important;
+  filter: brightness(1.55) contrast(1.12) saturate(1.15) !important;
+}
