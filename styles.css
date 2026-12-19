@@ -419,3 +419,21 @@ footer {
     url("assets/img/crypto-bg.jpeg") !important;
   filter: brightness(1.55) contrast(1.12) saturate(1.15) !important;
 }
+
+.slide-logos {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0.9rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 10px;
+  background: rgba(248, 250, 252, 0.95);
+  border: 1px solid rgba(125, 211, 252, 0.35);
+}
+
+.slide-logo {
+  display: block;
+  height: 36px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+}
