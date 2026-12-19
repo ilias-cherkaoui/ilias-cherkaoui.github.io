@@ -24,26 +24,25 @@
   ],
   "blog": [
     {
-      "slug": "welcome-and-architecture",
+      "slug": "quantum-safe-embedded-systems",
       "date": "2026-12-19",
-      "category": "Architecture",
-      "readTime": "3 min read",
-      "title": "Why This Portfolio Uses Zero-Lock-In Static Architecture",
-      "excerpt": "How to pair GitHub Pages with JSON-driven content files so adding blog posts, news items, or new sections stays effortless.",
+      "category": "Post-Quantum Cryptography",
+      "readTime": "Coming soon",
+      "title": "Post-Quantum Cryptography on Resource-Constrained Hardware",
+      "excerpt": "Practical perspectives on implementing isogeny-based and hybrid post-quantum schemes on embedded microcontrollers.",
       "body": [
-        "A researcher's web presence should outlive any proprietary builder or hosting subscription. By keeping markup clean and storing posts in content/posts.json, publishing a new blog entry or announcement takes under a minute.",
-        "Every section on this site is modular: you can reorder blocks, add new cards, or update publications without touching layout plumbing."
+        "Full article coming soon."
       ]
     },
     {
-      "slug": "placeholder-pqc-notes",
-      "date": "2026-12-01",
-      "category": "Draft / Placeholder",
-      "readTime": "2 min read",
-      "title": "[Placeholder] Notes on p-adic Isogenies & Embedded Hardware",
-      "excerpt": "Draft slot reserved for upcoming benchmarks, ESP32 memory notes, and formal verification takeaways.",
+      "slug": "formal-verification-and-zero-trust-ai",
+      "date": "2026-12-10",
+      "category": "Security & AI",
+      "readTime": "Coming soon",
+      "title": "Formal Verification for Quantum-Resistant Zero-Trust AI",
+      "excerpt": "Connecting category theory, symbolic verification, and provable security guarantees for modern AI pipelines.",
       "body": [
-        "Replace this placeholder entry in content/posts.json whenever your writeup is ready. Add a new object to the blog array and it renders automatically with search and category filtering."
+        "Full article coming soon."
       ]
     }
   ]
