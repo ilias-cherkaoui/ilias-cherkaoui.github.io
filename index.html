@@ -32,8 +32,6 @@
           <div class="dropdown-menu">
             <a href="#teaching">Teaching &amp; Mentorship</a>
             <a href="#service">Service &amp; Outreach</a>
-            <button type="button" id="openComposerBtn">+ Quick Post / News Draft</button>
-            <button type="button" id="exportJsonBtn">Download posts.json</button>
           </div>
         </div>
       </nav>
@@ -132,28 +130,6 @@
           <span class="section-sub">Research Notes &amp; Perspectives</span>
         </div>
         <div class="grid-2" id="blogList"></div>
-
-        <div class="editor-panel" id="editorPanel">
-          <h3 style="margin:0 0 0.5rem;">Quick Draft Composer (Exportable JSON)</h3>
-          <p class="section-sub" style="margin:0 0 0.75rem;">
-            Add a draft here to preview immediately, then click <strong>Download posts.json</strong> and commit it to <code>content/posts.json</code>.
-          </p>
-          <form id="composerForm">
-            <div class="editor-grid">
-              <select class="chip" id="postType">
-                <option value="blog">Blog Entry</option>
-                <option value="news">News Item</option>
-              </select>
-              <input class="search-input" id="postDate" type="date" value="2026-12-19" />
-              <input class="search-input" id="postTitle" type="text" placeholder="Title" required />
-              <input class="search-input" id="postCategory" type="text" placeholder="Category / Tag (e.g. PQC, Grant)" />
-            </div>
-            <textarea class="search-input" id="postBody" placeholder="Write summary or post body..." required></textarea>
-            <div class="cta-row" style="margin-top:0.7rem;">
-              <button class="btn btn-primary" type="submit">Add to Preview</button>
-            </div>
-          </form>
-        </div>
       </div>
     </section>
 
