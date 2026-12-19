@@ -456,3 +456,29 @@ footer {
   border-radius: 8px;
   object-fit: contain;
 }
+
+.slide-logos,
+.slide-logos * {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.slide-logos {
+  display: inline-flex !important;
+  align-items: center !important;
+  margin-top: 0.9rem !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+.slide-logo {
+  display: block !important;
+  height: 44px !important;
+  width: auto !important;
+  max-width: 240px !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 8px !important;
+  object-fit: contain !important;
+}
