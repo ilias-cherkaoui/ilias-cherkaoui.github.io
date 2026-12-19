@@ -382,3 +382,14 @@ footer {
   animation: cryptoDrift 28s ease-in-out infinite alternate;
   will-change: transform;
 }
+
+:root {
+  --accent: #38bdf8;
+  --accent-2: #7dd3fc;
+}
+
+.eyebrow {
+  color: #bae6fd;
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(125, 211, 252, 0.34);
+}
