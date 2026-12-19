@@ -337,3 +337,29 @@ footer {
   }
   .nav-links.open { display: flex; }
 }
+
+.bg-layer {
+  animation: cryptoDrift 14s ease-in-out infinite alternate;
+}
+
+.bg-layer::after {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background: radial-gradient(
+    circle at 30% 35%,
+    rgba(56, 189, 248, 0.18),
+    transparent 42%
+  );
+  animation: cyanSweep 10s ease-in-out infinite alternate;
+}
+
+@keyframes cryptoDrift {
+  0%   { transform: translate3d(-3%, -2%, 0) scale(1.03); }
+  100% { transform: translate3d(3%, 2%, 0) scale(1.10); }
+}
+
+@keyframes cyanSweep {
+  0%   { transform: translate3d(-8%, -4%, 0); opacity: 0.45; }
+  100% { transform: translate3d(10%, 6%, 0); opacity: 0.85; }
+}
