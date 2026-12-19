@@ -11,28 +11,28 @@ const slidesData = [
     badge: "Flagship Grant • PI",
     title: "AIQ-Shield (€123,373 — TU RISE)",
     desc: "Quantum-Proofing AI: A Zero-Trust Approach combining post-quantum cryptography and formal assurance.",
-    logo: "assets/img/logos/aiq_shield.jpg",
+    logo: "assets/img/aiq_shield.jpg",
     logoAlt: "AIQ-Shield logo"
   },
   {
     badge: "National Infrastructure",
     title: "IrelandQCI (€10M)",
     desc: "Building a Quantum Communication Infrastructure for Ireland under Digital Europe & Irish Government.",
-    logo: "assets/img/logos/irelandQCI.png",
+    logo: "assets/img/irelandQCI.png",
     logoAlt: "IrelandQCI logo"
   },
   {
     badge: "Patent Filing • 2026",
     title: "UK Patent Application GB2613872.7 — PairLock",
     desc: "Quantum-verified, tamper-evident ML-KEM key exchange embedding CHSH nonlocality verification.",
-    logo: "assets/img/logos/pairlock.png",
+    logo: "assets/img/pairlock.png",
     logoAlt: "PairLock logo"
   },
   {
     badge: "Horizon Europe",
     title: "QUESTING (€4.5M) & Q-FENCE (€7.5M)",
     desc: "Quantum network debugging, supervision, and quantum-resistant digital infrastructure.",
-    logo: "assets/img/logos/qfence.png",
+    logo: "assets/img/qfence.png",
     logoAlt: "Q-FENCE logo"
   }
 ];
