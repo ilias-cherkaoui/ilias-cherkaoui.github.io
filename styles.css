@@ -257,22 +257,26 @@ footer {
   .nav-links.open { display: flex; }
 }
 
-#contact .social-icons {
+#contact .social-icons,
+.social-icons {
   display: flex !important;
   flex-direction: row !important;
-  flex-wrap: wrap;
-  gap: 0.9rem;
-  align-items: center;
-  margin-top: 0.5rem;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 0.9rem !important;
+  width: 100% !important;
 }
 
-#contact .icon-btn {
-  width: 48px;
-  height: 48px;
-  flex: 0 0 48px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+#contact .social-icons > a,
+.social-icons > a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 48px !important;
+  height: 48px !important;
+  flex: 0 0 48px !important;
+  margin: 0 !important;
   border-radius: 12px;
   color: #cbd5e1;
   background: rgba(15, 23, 42, 0.75);
@@ -280,14 +284,17 @@ footer {
   transition: transform 0.2s ease, color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
 }
 
-#contact .icon-btn svg {
+#contact .social-icons > a svg,
+.social-icons > a svg {
   width: 22px;
   height: 22px;
   display: block;
 }
 
-#contact .icon-btn:hover,
-#contact .icon-btn:focus-visible {
+#contact .social-icons > a:hover,
+#contact .social-icons > a:focus-visible,
+.social-icons > a:hover,
+.social-icons > a:focus-visible {
   color: #38bdf8;
   border-color: #38bdf8;
   background: rgba(56, 189, 248, 0.12);
