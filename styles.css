@@ -308,7 +308,7 @@ body {
   background-color: #050b18;
   background-image:
     linear-gradient(180deg, rgba(5, 11, 24, 0.72) 0%, rgba(5, 11, 24, 0.88) 100%),
-    url("assets/img/crypto-bg.jpg");
+    url("assets/img/crypto-bg.jpeg");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
