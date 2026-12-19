@@ -1,0 +1,50 @@
+{
+  "news": [
+    {
+      "date": "2026-12",
+      "tag": "Patent",
+      "title": "UK Patent Application GB2613872.7 Filed",
+      "summary": "Quantum-verified, tamper-evident ML-KEM key exchange technology embedding CHSH nonlocality verification.",
+      "link": "#publications"
+    },
+    {
+      "date": "2026-10",
+      "tag": "Publication",
+      "title": "Categorical Framework Published in Scientific Reports",
+      "summary": "Nature Scientific Reports 16(1), 7030: quantum-resistant zero-trust AI security.",
+      "link": "#publications"
+    },
+    {
+      "date": "2026-05",
+      "tag": "Conference",
+      "title": "IEEE ICC 2026 Presentation in Glasgow",
+      "summary": "Presented dyadic-chaotic lifting S-boxes for enhanced physical-layer security in 6G networks.",
+      "link": "#publications"
+    }
+  ],
+  "blog": [
+    {
+      "slug": "welcome-and-architecture",
+      "date": "2026-12-19",
+      "category": "Architecture",
+      "readTime": "3 min read",
+      "title": "Why This Portfolio Uses Zero-Lock-In Static Architecture",
+      "excerpt": "How to pair GitHub Pages with JSON-driven content files so adding blog posts, news items, or new sections stays effortless.",
+      "body": [
+        "A researcher's web presence should outlive any proprietary builder or hosting subscription. By keeping markup clean and storing posts in content/posts.json, publishing a new blog entry or announcement takes under a minute.",
+        "Every section on this site is modular: you can reorder blocks, add new cards, or update publications without touching layout plumbing."
+      ]
+    },
+    {
+      "slug": "placeholder-pqc-notes",
+      "date": "2026-12-01",
+      "category": "Draft / Placeholder",
+      "readTime": "2 min read",
+      "title": "[Placeholder] Notes on p-adic Isogenies & Embedded Hardware",
+      "excerpt": "Draft slot reserved for upcoming benchmarks, ESP32 memory notes, and formal verification takeaways.",
+      "body": [
+        "Replace this placeholder entry in content/posts.json whenever your writeup is ready. Add a new object to the blog array and it renders automatically with search and category filtering."
+      ]
+    }
+  ]
+}
