@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dr. Ilias Cherkaoui — Quantum Encryption &amp; Security</title>
+  <meta name="description" content="Designing Quantum-Resistant Security — From Mathematical Proofs to Embedded Hardware." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <strong>Dr. Ilias Cherkaoui</strong>
+        <span>Walton Institute • SETU</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">Menu</button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#research">Research &amp; Projects</a>
+        <a href="#blog">Blog</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications &amp; Patents</a>
+        <a href="#contact">Contact</a>
+
+        <div class="dropdown" data-dropdown>
+          <button class="drop-btn" type="button" aria-expanded="false">More ▾</button>
+          <div class="dropdown-menu">
+            <a href="#teaching">Teaching &amp; Mentorship</a>
+            <a href="#service">Service &amp; Outreach</a>
+            <button type="button" id="openComposerBtn">+ Quick Post / News Draft</button>
+            <button type="button" id="exportJsonBtn">Download posts.json</button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="border-top:none;">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Post-Quantum Cryptography • Formal Verification</span>
+          <h1>Dr. Ilias Cherkaoui</h1>
+          <p class="tagline">Designing Quantum-Resistant Security — From Mathematical Proofs to Embedded Hardware.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#research">Explore Research</a>
+            <a class="btn btn-ghost" href="#publications">Publications &amp; Patent</a>
+            <a class="btn btn-ghost" href="#contact">Profiles &amp; Contact</a>
+          </div>
+        </div>
+
+        <div class="slideshow" aria-label="Featured highlights">
+          <div class="slides" id="slidesTrack"></div>
+          <div class="slide-controls">
+            <button class="ctrl-btn" id="prevSlide" type="button" aria-label="Previous slide">←</button>
+            <div class="dots" id="slideDots"></div>
+            <button class="ctrl-btn" id="nextSlide" type="button" aria-label="Next slide">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>About</h2>
+          <span class="section-sub">Waterford, Ireland</span>
+        </div>
+        <div class="about-grid">
+          <div class="portrait-card">
+            <!-- Drop your photo at assets/img/portrait.jpg and update src below -->
+            <img src="assets/img/portrait-placeholder.svg" alt="Portrait placeholder for Dr. Ilias Cherkaoui" />
+            <div class="portrait-caption">Dr. Ilias Cherkaoui</div>
+            <div class="portrait-note">Add your photo to <code>assets/img/portrait.jpg</code></div>
+          </div>
+          <div class="card">
+            <p>
+              Dr. Ilias Cherkaoui is a Quantum Encryption and Security postdoctoral researcher at the
+              <strong>Walton Institute</strong>, South East Technological University (SETU), Waterford, Ireland
+              (joined 2024). He holds a B.Sc. in Fundamental Mathematics, an M.Sc. in Cryptography and
+              Information Security, and a Ph.D. in Applied Mathematics focusing on cryptographic applications.
+              Previously, he taught Algebra, Calculus, and Numerical Analysis, and researched dynamical systems
+              at the intersection of number theory—particularly chaos theory and ergodic theory. His current work
+              bridges mathematical proofs with real-world post-quantum cryptography, quantum-safe protocols, and
+              cybersecurity.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Research &amp; Projects</h2>
+          <span class="section-sub">Interests &amp; Funded Leadership</span>
+        </div>
+        <div class="grid-2" style="margin-bottom:1.1rem;">
+          <article class="card">
+            <div class="meta">Research Interests</div>
+            <h3>Core Pillars</h3>
+            <p>
+              <strong>Post-Quantum Cryptography:</strong> Lattice-based, isogeny-based (SIKE/supersingular), and code-based.<br/>
+              <strong>Quantum-Safe Protocols:</strong> QMA-completeness, CHSH nonlocality, IrelandQCI.<br/>
+              <strong>Zero-Trust AI:</strong> Categorical modeling, statistical drift detection, privacy-preserving ML.<br/>
+              <strong>6G Physical Layer:</strong> Dyadic-chaotic lifting S-Boxes, zero-knowledge private routing.<br/>
+              <strong>Formal Verification:</strong> ProVerif, Tamarin, CryptoVerif, Scyther, F*, pi-calculus (Dolev–Yao).
+            </p>
+          </article>
+          <article class="card">
+            <div class="meta">Funding Leadership</div>
+            <h3>Major Research Projects</h3>
+            <p>
+              <strong>AIQ-Shield (PI):</strong> TU RISE, €123,373 (Oct. 2024 – Present).<br/>
+              <strong>IrelandQCI (Postdoc):</strong> Digital Europe &amp; Irish Gov., €10M (Jan. 2024 – Present).<br/>
+              <strong>QUESTING (Co-Supervisor):</strong> HORIZON-MSCA-2024-DN, €4.5M (Apr. 2025 – Present).<br/>
+              <strong>Q-FENCE (Technical Officer):</strong> HORIZON-CL3-2024-CS, €7.5M (Apr. 2025 – Present).
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Blog</h2>
+          <span class="section-sub">Backed by <code>content/posts.json</code></span>
+        </div>
+        <div class="toolbar">
+          <div id="blogFilters" style="display:flex;gap:0.45rem;flex-wrap:wrap;"></div>
+          <input class="search-input" id="blogSearch" type="search" placeholder="Filter notes &amp; drafts..." />
+        </div>
+        <div class="grid-2" id="blogList"></div>
+
+        <div class="editor-panel" id="editorPanel">
+          <h3 style="margin:0 0 0.5rem;">Quick Draft Composer (Exportable JSON)</h3>
+          <p class="section-sub" style="margin:0 0 0.75rem;">
+            Add a draft here to preview immediately, then click <strong>Download posts.json</strong> and commit it to <code>content/posts.json</code>.
+          </p>
+          <form id="composerForm">
+            <div class="editor-grid">
+              <select class="chip" id="postType">
+                <option value="blog">Blog Entry</option>
+                <option value="news">News Item</option>
+              </select>
+              <input class="search-input" id="postDate" type="date" value="2026-12-19" />
+              <input class="search-input" id="postTitle" type="text" placeholder="Title" required />
+              <input class="search-input" id="postCategory" type="text" placeholder="Category / Tag (e.g. PQC, Grant)" />
+            </div>
+            <textarea class="search-input" id="postBody" placeholder="Write summary or post body..." required></textarea>
+            <div class="cta-row" style="margin-top:0.7rem;">
+              <button class="btn btn-primary" type="submit">Add to Preview</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>News</h2>
+          <span class="section-sub">Milestones &amp; Announcements</span>
+        </div>
+        <div class="grid-3" id="newsList"></div>
+      </div>
+    </section>
+
+    <section id="publications" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Publications &amp; Patents</h2>
+          <span class="section-sub">Expandable Archive</span>
+        </div>
+
+        <details class="pub-group" open>
+          <summary>Patents &amp; Intellectual Property</summary>
+          <ul>
+            <li><strong>UK Patent Application GB2613872.7 (2026):</strong> Quantum-verified, tamper-evident ML-KEM cryptographic key exchange technology embedding CHSH nonlocality verification check.</li>
+          </ul>
+        </details>
+
+        <details class="pub-group" open>
+          <summary>Senior-Author / Peer-Reviewed Publications (9)</summary>
+          <ul>
+            <li><strong>Dyadic-Chaotic Lifting S-Boxes for Enhanced Physical-Layer Security within 6G Networks</strong> — I. Cherkaoui, I. Dey. <em>IEEE ICC 2026</em>, Glasgow, UK.</li>
+            <li><strong>Categorical framework for quantum-resistant zero-trust AI security</strong> — I. Cherkaoui, C. Clarke, J. Horgan, I. Dey. <em>Nature – Scientific Reports</em>, 16(1), 7030 (2026).</li>
+            <li><strong>Novel hybrid post-quantum encryption design on embedded devices</strong> — I. Cherkaoui, O. Ali, J. Horgan. <em>IEEE ETFA</em>, 2024.</li>
+            <li><strong>Diffie-Hellman Multi-Challenge using a New Lossy Trapdoor Function Construction</strong> — I. Cherkaoui. <em>IAENG Int. J. Appl. Math.</em>, 51(3), 1–7, 2021.</li>
+            <li><strong>On the use of Egyptian fractions for stream ciphers</strong> — I. Cherkaoui, F. Zinoun. <em>J. Discrete Math. Sci. Cryptogr.</em>, 26(1), 139–152, 2021.</li>
+            <li><strong>Formal Verification of Confidentiality in DNSSEC and E-DNSSEC Protocols using pi-calculus and ProVerif</strong> — K. Chetioui, G. Orhanou, H. Bensaid, I. Cherkaoui, Y. Chibi. <em>Procedia Comput. Sci.</em>, 160, 752–757, 2019.</li>
+            <li><strong>On the Egyptian Product-Based Encryption</strong> — I. Cherkaoui, F. Zinoun. <em>ICRAMCS</em>, 2019.</li>
+            <li><strong>RSDD: Resilient Statistical Drift Detection for vSDN Hypervisors</strong> — M. K. Hassan, I. Cherkaoui, I. Y. Alshareef, H. Hamam, I. Dey. <em>IEEE Networking Letters</em>, 2026.</li>
+            <li><strong>Adaptive Utility Driven Resource Orchestration for Resilient AI (AURORA-AI)</strong> — R. Mhapsekar, I. Cherkaoui, L. Abraham, I. Dey. <em>IEEE RTSI 2026</em>, Espoo, Finland.</li>
+          </ul>
+        </details>
+
+        <details class="pub-group">
+          <summary>Preprints &amp; Cryptology Archives (9)</summary>
+          <ul>
+            <li>CRT-Decomposed Σ-Protocols for CSIDH (arXiv:2609.26258, 2026)</li>
+            <li>Deterministic Johnson–Lindenstrauss Projections from Pisot β-Transformations for Zero-Knowledge Private Routing (arXiv:2608.13078, 2026)</li>
+            <li>Adaptive Utility driven Resource Orchestration for Resilient AI (AURORA-AI) (arXiv:2606.27005, 2026)</li>
+            <li>Wavelet-Packet-based Noise Signatures With Higher-Order Statistics for Anomaly Prediction (arXiv:2512.12528, 2025)</li>
+            <li>Engel p-adic Isogeny-based Cryptography over Laurent Series: Foundations, Security, and an ESP32 Implementation (arXiv:2511.20533, 2025)</li>
+            <li>QMA Complete Quantum-Enhanced Kyber: Provable Security Through CHSH Nonlocality (arXiv:2511.12318, 2025)</li>
+            <li>Quasi-cyclic Linear Error-Block Code-based Post-quantum Signature (arXiv:2503.23405, 2025)</li>
+            <li>Zero-Trust Post-quantum Cryptography Implementation Using Category Theory (IACR ePrint, 2025)</li>
+            <li>Engel p-adic Supersingular Isogeny-based Cryptography over Laurent series (IACR ePrint, 2025)</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section id="teaching" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Teaching &amp; Mentorship</h2>
+          <span class="section-sub">Modules &amp; Supervision</span>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Mathematics</h3>
+            <p>Algebra, Discrete Mathematics, Ergodic Theory, Number Theory, Linear Algebra, Cryptographic Mathematics, Dynamical Systems.</p>
+          </article>
+          <article class="card">
+            <h3>CS &amp; Security</h3>
+            <p>Software Engineering, Secure Systems Design, Post-Quantum Cryptography, Network Security, Formal Verification, AI Architecture.</p>
+          </article>
+          <article class="card">
+            <h3>Delivery &amp; Supervision</h3>
+            <p>Lectures, labs, and tutorials at Mohammed V University (2019–2023); undergraduate dissertations and postgraduate co-supervision.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="service" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Service &amp; Outreach</h2>
+          <span class="section-sub">Community &amp; Standards</span>
+        </div>
+        <div class="card">
+          <p>
+            Peer reviewer for international cryptography and information security journals; conference speaker;
+            UM5R Scientific Committee co-founder (2021–2022); eLife outreach (2017–2018); ISOC chapter member
+            (2017–Present); Cloud Security Alliance Quantum-Safe Security Working Group (2024–Present).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contact &amp; Profiles</h2>
+          <span class="section-sub">Placeholder slot ready for direct email/form links</span>
+        </div>
+        <div class="link-list">
+          <a class="pill-link" href="https://waltoninstitute.ie/about/staff/dr-ilias-cherkaoui" target="_blank" rel="noopener">Walton Institute</a>
+          <a class="pill-link" href="https://www.setu.ie/staff/ilias-cherkaoui" target="_blank" rel="noopener">SETU Staff</a>
+          <a class="pill-link" href="https://scholar.google.com/citations?user=bA0j7UcAAAAJ&hl=fr" target="_blank" rel="noopener">Google Scholar</a>
+          <a class="pill-link" href="https://www.linkedin.com/in/dr-ilias-cherkaoui-260627132/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="pill-link" href="https://github.com/ilias-cherkaoui" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>© 2026 Dr. Ilias Cherkaoui • Hosted on GitHub Pages (<code>ilias-cherkaoui.github.io</code>)</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
